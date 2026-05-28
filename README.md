@@ -1,6 +1,6 @@
 # OLX Jobs Scraper
 
-Extract structured data from [olx.pl](https://olx.pl) — jobs from 7 OLX country sites (olx.pl, olx.ro, olx.pt, olx.ua, olx.uz, olx.bg, olx.kz). Pick country via input. City names in local Cyrillic or Latin. Structured salary, GPS, contract type, work mode, experience, employer, incremental change tracking.
+Extract structured job data from **7 OLX country sites** — [olx.pl](https://olx.pl) (Poland), [olx.ro](https://olx.ro) (Romania), [olx.pt](https://olx.pt) (Portugal), [olx.ua](https://olx.ua) (Ukraine), [olx.uz](https://olx.uz) (Uzbekistan), [olx.bg](https://olx.bg) (Bulgaria), and [olx.kz](https://olx.kz) (Kazakhstan). Pick country via input. City names work in local Cyrillic or Latin transliteration (Київ/Kyiv, София/Sofia, Алматы/Almaty). Structured salary, GPS, contract type, work mode, experience, employer, and incremental change tracking.
 
 **[OLX Jobs Scraper on Apify →](https://apify.com/blackfalcondata/olx-jobs-scraper?fpr=1h3gvi)**
 
@@ -44,16 +44,16 @@ Your **$5 monthly platform credit** is enough to run this actor right away — a
 ## Use cases
 
 **Data pipeline automation**
-Integrate with your ETL pipeline to collect structured listings from olx.pl on a schedule. Export to CSV, JSON, or directly to your database. Use compact mode to control output size.
+Integrate with your ETL pipeline to collect structured listings from any of the 7 OLX country sites on a schedule. Export to CSV, JSON, or directly to your database. Use compact mode to control output size.
 
 **Market research**
-Monitor listings, track trends, and analyze market dynamics with structured, deduplicated data from olx.pl.
+Monitor listings, track trends, and analyze market dynamics with structured, deduplicated data across OLX's Polish, Romanian, Portuguese, Ukrainian, Uzbek, Bulgarian, and Kazakh job markets.
 
 **Change monitoring**
 Run daily or hourly in incremental mode to capture only new, updated, or expired listings. Perfect for price-tracking, churn analysis, and alerting pipelines.
 
 **Compensation benchmarking**
-Aggregate salary ranges across roles, industries, and locations on olx.pl to inform pricing decisions, hiring plans, or candidate negotiations.
+Aggregate salary ranges across roles, industries, and locations in 7 Central/Eastern European and Central Asian markets to inform pricing decisions, hiring plans, or candidate negotiations.
 
 **AI / LLM training data**
 Structured JSON per listing is ready for RAG pipelines, embeddings, and agent workflows. Compact mode trims tokens for LLM context windows.
@@ -253,14 +253,17 @@ See the [actor on Apify](https://apify.com/blackfalcondata/olx-jobs-scraper?fpr=
 
 ## FAQ
 
-**How do I scrape olx.pl?**
-Use this actor on Apify to extract structured data from olx.pl. Configure your search query and filters in the input, then click Start — no coding required.
+**How do I scrape OLX jobs?**
+Use this actor on Apify to extract structured job data from any of the 7 supported OLX country sites (olx.pl, olx.ro, olx.pt, olx.ua, olx.uz, olx.bg, olx.kz). Pick the country, configure your search query and filters, then click Start — no coding required.
 
-**How do I get olx.pl data as JSON, CSV, or Excel?**
+**Which OLX countries are supported?**
+Poland (olx.pl), Romania (olx.ro), Portugal (olx.pt), Ukraine (olx.ua), Uzbekistan (olx.uz), Bulgaria (olx.bg), and Kazakhstan (olx.kz). City names work in local Cyrillic or Latin — type "Київ" or "Kyiv", "София" or "Sofia", "Алматы" or "Almaty".
+
+**How do I get OLX data as JSON, CSV, or Excel?**
 The actor writes each listing to Apify's dataset. Download as JSON, CSV, or Excel from the Console, stream via the API, or push to Make, Zapier, Airbyte, or Keboola.
 
-**Is it legal to scrape olx.pl?**
-Web scraping of publicly available data is generally legal. This actor only accesses publicly visible information. Always check olx.pl's terms of service for your specific use case.
+**Is it legal to scrape OLX?**
+Web scraping of publicly available data is generally legal. This actor only accesses publicly visible information. Always check the relevant OLX country site's terms of service for your specific use case.
 
 **How much does it cost?**
 Pay-per-event pricing — you only pay for listings extracted. Apify's free $5 credit is enough to run thousands of results before you pay anything.
